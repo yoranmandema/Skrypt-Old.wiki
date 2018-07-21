@@ -1,4 +1,4 @@
-# Skrypt Math Functions
+# ![S](https://cdn.discordapp.com/emojis/470089144199151618.png?v=1)krypt Math Functions
 
 Function | Returns | Description
 --- | :---: | ---
