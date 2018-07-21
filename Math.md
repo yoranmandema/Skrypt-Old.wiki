@@ -11,3 +11,4 @@ Min(numeric A, numeric B) | Returns the minimum of the two inputs
 Max(numeric A, numeric B) | Returns the maximum of the two inputs
 Clamp(numeric A, numeric B, numeric C) | Returns the value of A limited between B and C
 Lerp(numeric Start, numeric End, numeric Mul) | Smooths between two values with Mul as a speed modifier __No idea if I'm right about this__
+Mod(numeric A, numeric B) | Returns the remainder of A divided by B
