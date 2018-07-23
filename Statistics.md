@@ -6,7 +6,6 @@ Mode(R) | N | Returns the most occurring number in a list
 Mean(R) | N | Returns the average value of a list
 Range(R) | N | Returns the number range between the smallest and largest values in a list
 Sort(R) | R | Returns a list in __Ascending__ order
-Count(R) | N | Returns the length of a list
 CountNotEmpty(R) | N | Returns the number of list entries that have an assigned value
 CountEmpty(R) | N | Returns the number of list entries that have no assigned value
 Large(R,N) | N | Returns the kth largest number in a list
