@@ -12,4 +12,5 @@ Max(N,N) | N | Returns the maximum of the two inputs
 Clamp(N,N,N) | N | Returns the value of A limited between B and C
 Lerp(N,N,N) | N | Linearly interpolates between two values
 Mod(N,N) | N | Returns the remainder of A divided by B
+
 [What is N?](https://github.com/KrispyteK/Skrypt/wiki/What-Do-These-Symbols-Mean%3F)
