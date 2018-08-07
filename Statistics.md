@@ -13,5 +13,3 @@ Small(R,N) | N | Returns the kth smallest number in a list
 Min(R) | N | Returns the smallest value in a list
 Max(R) | N | Returns the largest value in a list
 MinIndex(R) | N | Returns the index of the smallest value in a list
-
-[What does the N and R mean?](https://github.com/KrispyteK/Skrypt/wiki/What-Do-These-Symbols-Mean%3F)
