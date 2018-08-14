@@ -4,14 +4,14 @@
 
 ### [Crypto](https://github.com/KrispyteK/Skrypt/wiki/Crypto)
 
-[Decoding](https://github.com/KrispyteK/Skrypt/wiki/Decoding)
+### [Decoding](https://github.com/KrispyteK/Skrypt/wiki/Decoding)
 
-[Encoding](https://github.com/KrispyteK/Skrypt/wiki/Encoding)
+### [Encoding](https://github.com/KrispyteK/Skrypt/wiki/Encoding)
 
-[I/O](https://github.com/KrispyteK/Skrypt/wiki/Inputs-and-Outputs)
+### [I/O](https://github.com/KrispyteK/Skrypt/wiki/Inputs-and-Outputs)
 
-[Math](https://github.com/KrispyteK/Skrypt/wiki/Math)
+### [Math](https://github.com/KrispyteK/Skrypt/wiki/Math)
 
-[Statistics](https://github.com/KrispyteK/Skrypt/wiki/Statistics)
+### [Statistics](https://github.com/KrispyteK/Skrypt/wiki/Statistics)
 
-[System](https://github.com/KrispyteK/Skrypt/wiki/System)
+### [System](https://github.com/KrispyteK/Skrypt/wiki/System)
