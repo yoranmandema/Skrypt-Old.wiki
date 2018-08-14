@@ -1,8 +1,8 @@
 ### WIP Sidebar, will change in the future!
 
-## Libraries
+# Libraries
 
-[Crypto](https://github.com/KrispyteK/Skrypt/wiki/Crypto)
+### [Crypto](https://github.com/KrispyteK/Skrypt/wiki/Crypto)
 
 [Decoding](https://github.com/KrispyteK/Skrypt/wiki/Decoding)
 
