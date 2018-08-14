@@ -17,3 +17,9 @@
 [Statistics](https://github.com/KrispyteK/Skrypt/wiki/Statistics)
 
 [System](https://github.com/KrispyteK/Skrypt/wiki/System)
+
+## Syntax
+
+[Functions](https://github.com/KrispyteK/Skrypt/wiki/Functions)
+
+[Using](https://github.com/KrispyteK/Skrypt/wiki/Using)
