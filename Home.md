@@ -1,3 +1,3 @@
-<p style="text-align: center;"><a href="https://cdn.discordapp.com/emojis/470089144199151618.png"/></p>
+<a style="align:center;" href="https://cdn.discordapp.com/emojis/470089144199151618.png"/>
 
 Welcome to the Skrypt wiki!
