@@ -12,3 +12,11 @@ using System.Math
 
 Round(3.14159265359)
 ```
+
+You can also store using clauses as variables. This can be useful for speeding up development of files.
+```cs
+using System
+sys = System
+
+sys.Round(3.14159265359)
+```
