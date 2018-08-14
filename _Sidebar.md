@@ -1,5 +1,7 @@
 ### WIP Sidebar, will change in the future!
 
+# [F.A.Q.](https://github.com/KrispyteK/Skrypt/wiki/Frequently-Asked-Questions)
+
 ## Libraries
 
 [Crypto](https://github.com/KrispyteK/Skrypt/wiki/Crypto)
